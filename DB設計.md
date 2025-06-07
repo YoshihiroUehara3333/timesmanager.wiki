@@ -6,8 +6,9 @@
 ## テーブル一覧
 本番環境では各テーブル名に"_prod"<br>
 開発環境では各テーブル名に"_dev"をそれぞれ付与する。<br>
+
+## PKについて<br>
 パーティションキーは下記のものを共通で使用する。<br>
-PK定義<br>
 * カラム名
   * partition_key
 * 構造
@@ -20,11 +21,9 @@ SK定義<br>
   * sort_key
 * 構造
   * `${sortKeyPrefix}#${date}`
-<br>
 
 ### channeldata
 channel_idをPKにチャンネルやユーザーの情報を保持するテーブル<br>
-
 
 ***
 
