@@ -53,26 +53,28 @@ ts
 posted_time
 edited_time
 
-作業記録
-SK形式
-#Workreport-(date)
+#### 作業記録
+#### prefix
+`#Workreport-#{date}`
 
-属性
-serial
-content
-overview
-goal
-progression[]
-target
-input_time
-memo
-created_time
+#### 属性
+* serial
+* status_cd
+* content
+  * task_name
+  * goal
+  * progression[]
+    * status_detail
+    * target
+    * input_time
+    * memo
+* created_time
 
-スレッド親元情報
-/makethreadによって作成されるスレッドの親元投稿の情報を保持する
+#### スレッド親元情報
+/makethreadによって作成されたスレッドの投稿に関する情報を保存する
 
-SK形式
- #Thread
+#### prefix
+`#Thread-#{thread_ts}`
 
 属性
 date
