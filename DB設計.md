@@ -1,9 +1,4 @@
-
-# DB設計
-
-***
-
-## テーブル一覧
+# テーブル一覧
 本番環境では各テーブル名に"_prod"<br>
 開発環境では各テーブル名に"_dev"をそれぞれ付与する。<br>
 
@@ -14,7 +9,7 @@
 * 構造
   * `${channelId}`<br>
 
-### postdata
+## postdata
 times内の投稿データを保持するテーブル<br>
 SK定義<br>
 * カラム名
@@ -22,7 +17,7 @@ SK定義<br>
 * 構造
   * `${sortKeyPrefix}#${date}`
 
-### channeldata
+## channeldata
 channel_idをPKにチャンネルやユーザーの情報を保持するテーブル<br>
 
 ***
