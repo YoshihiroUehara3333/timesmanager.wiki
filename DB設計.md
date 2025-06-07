@@ -18,7 +18,7 @@ times内の投稿データを保持するテーブル<br>
 * カラム名
   * sort_key
 * 構造
-  * `${sortKeyPrefix}#${date} or ${thread_ts}`
+  * `${sortKeyPrefix}#${date}`
 
 ## channeldata
 channel_idをPKにチャンネルやユーザーの情報を保持するテーブル<br>
@@ -55,12 +55,13 @@ channel_idをPKにチャンネルやユーザーの情報を保持するテー�
 
 #### 作業記録
 ##### prefix
-`#Workreport-#{date}`
+`#Workreport#${date}`
 
 ##### 属性
 * serial
   * 1ユーザごとに、1回入力するごとに1から連番で振られていく識別用番号
   * 採番は1日区切りでリセットされる
+* thread_ts
 * status_cd
 * content
   * task_name
@@ -81,20 +82,20 @@ channel_idをPKにチャンネルやユーザーの情報を保持するテー�
 #### スレッド親元情報
 /makethreadによって作成されたスレッドの投稿に関する情報を保存する
 
-#### prefix
-`#Thread-#{thread_ts}`
+##### prefix
+`#Thread`
 
-属性
+#####属性
 date
 created_time
 thread_ts
 slack_url
 
-スレッド内投稿
-SK形式
-#Post-(thread_ts)
+#### スレッド内投稿
+##### prefix
+`#Post`
 
-属性
+##### 属性
 serial
 type
 text
@@ -103,7 +104,7 @@ content
 posted_time
 hh:mm
 
-channeldata
+## channeldata
 属性
 channel
 title
