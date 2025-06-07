@@ -27,7 +27,7 @@ channel_idをPKにチャンネルやユーザーの情報を保持するテー�
 
 ***
 
-**## データ構造**
+## データ構造
 テーブル別に保存対象となるデータと構造について記載
 
 ## postdata
@@ -38,12 +38,11 @@ channel_idをPKにチャンネルやユーザーの情報を保持するテー�
 #### prefix
 `#Diary`
 
-属性
-date
-YYYY-MM-DD
-attendance_type
-0:出社
-1:リモート
+#### 属性
+* date
+  * YYYY-MM-DD
+* working_place_cd
+  * コード定義一覧ページ
 content
 working_time
 hh:mm-hh:mm
