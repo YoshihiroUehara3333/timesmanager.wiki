@@ -7,6 +7,7 @@ DBの設計について記載
 * 構造
   * `${channelId}`<br>
 
+## テーブル一覧
 #### テーブル名のpostfixについて
 本番環境では各テーブル名に"_prod"<br>
 開発環境では各テーブル名に"_dev"をそれぞれ付与する。<br>
@@ -17,7 +18,7 @@ times内の投稿データを保持するテーブル<br>
 * カラム名
   * sort_key
 * 構造
-  * `${sortKeyPrefix}#${date}`
+  * `${sortKeyPrefix}#${date} or ${thread_ts}`
 
 ## channeldata
 channel_idをPKにチャンネルやユーザーの情報を保持するテーブル<br>
@@ -26,15 +27,16 @@ channel_idをPKにチャンネルやユーザーの情報を保持するテー�
 
 ***
 
-## データ構造
-### postdata
+**## データ構造**
+テーブル別に保存対象となるデータと構造について記載
 
+## postdata
 
 #### 日報データ
 日報データに関する情報
 
-SK形式
-#Diary
+#### prefix
+`#Diary`
 
 属性
 date
