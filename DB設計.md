@@ -35,29 +35,29 @@ channel_idをPKにチャンネルやユーザーの情報を保持するテー�
 #### 日報データ
 日報データに関する情報
 
-#### prefix
+##### prefix
 `#Diary`
 
-#### 属性
+##### 属性
 * date
   * YYYY-MM-DD
 * working_place_cd
   * コード定義一覧ページ
-content
-working_time
-hh:mm-hh:mm
-evaluation
-other
-slack_url
-ts
-posted_time
-edited_time
+* content
+* working_time
+* hh:mm-hh:mm
+* evaluation
+* other
+* slack_url
+* thread_ts
+* posted_time
+* edited_time
 
 #### 作業記録
-#### prefix
+##### prefix
 `#Workreport-#{date}`
 
-#### 属性
+##### 属性
 * serial
 * status_cd
 * content
