@@ -8,24 +8,33 @@
 開発環境では各テーブル名に"_dev"をそれぞれ付与する<br>
 パーティションキーはそれぞれ共通のものを使用する<br>
 <br>
-### postdata
-times内の投稿データを保持するテーブル<br>
-
-### channeldata
-channel_idをPKにチャンネルやユーザーの情報を保持するテーブル<br>
-<br>
 PK定義<br>
 * カラム名
   * partition_key
 * 構造
   * `${channelId}`
 <br>
+<br>
+### postdata
+times内の投稿データを保持するテーブル<br>
+SK定義<br>
+* カラム名
+  * sort_key
+* 構造
+  * `${sortKeyPrefix}#${date}`
+<br>
+
+### channeldata
+channel_idをPKにチャンネルやユーザーの情報を保持するテーブル<br>
+
 
 ***
 
 ## データ構造
 ### postdata
-日報データ
+
+
+#### 日報データ
 日報データに関する情報
 
 SK形式
