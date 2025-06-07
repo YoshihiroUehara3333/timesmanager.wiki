@@ -9,7 +9,7 @@ Dynamo DBを使用する。<br>
 
 ## postdata
 times内の投稿データを保持するテーブル<br>
-SK定義<br>
+ソートキーは下記のものを利用する<br>
 * カラム名
   * sort_key
 * 構造
