@@ -33,7 +33,7 @@ channel_idをPKにチャンネルやユーザーの情報を保持するテー�
 ## postdata
 
 #### 日報データ
-日報データに関する情報
+1日1回フォーマットに沿って送られてくる日報データを保存する
 
 ##### prefix
 `#Diary`
@@ -59,15 +59,23 @@ channel_idをPKにチャンネルやユーザーの情報を保持するテー�
 
 ##### 属性
 * serial
+  * 1ユーザごとに、1回入力するごとに1から連番で振られていく識別用番号
+  * 採番は1日区切りでリセットされる
 * status_cd
 * content
   * task_name
+    * タスク名
   * goal
+    * 作業完了条件
   * progression[]
     * status_detail
-    * target
+      * 入力時点での状況
+    * target_time
+      * 作業完了目標の時間
     * input_time
+      * 入力時間
     * memo
+      * メモ
 * created_time
 
 #### スレッド親元情報
