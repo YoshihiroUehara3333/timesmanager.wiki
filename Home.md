@@ -1,4 +1,4 @@
-# timesmanagerまとめ
+# timesmanager
 
 ## ■背景
 
