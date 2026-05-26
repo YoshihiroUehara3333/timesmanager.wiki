@@ -7,3 +7,9 @@ timesmanager-ec2-prod<br>
 開発環境<br>
 timesmanager-ec2-dev<br>
 
+
+### IAM関連
+Github用のOIDCプロバイダー作成
+`aws iam create-open-id-connect-provider \
+  --url https://token.actions.githubusercontent.com \
+  --client-id-list sts.amazonaws.com`
