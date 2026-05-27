@@ -16,16 +16,17 @@
 2. ミドルウェアインストール
     1. Java / JDK
         - Amazon Coretto 21
-        - 'dnf list --available "java-*corretto*"'
+        - `dnf list --available "java-*corretto*"`
+        - `sudo dnf -y install <インストールしたいバージョン>`
     2. Nginx
-    3. Git
-    4. unzip など必要ツール
+        - `sudo dnf install -y nginx`
 
 3. timesmanager-backendのデプロイ
-    1. GitHub Actions または手動でjar配置
+    1. GitHub Actions でjar配置
     2. systemdサービス作成
     3. application.yml / 環境変数設定
     4. DynamoDB接続確認
+        - IAMロールアタッチ
     5. Spring Boot起動確認
 
 4. Nginx設定
