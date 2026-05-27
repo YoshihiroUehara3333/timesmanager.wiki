@@ -3,7 +3,7 @@
 1. EC2インスタンス作成
     1. Amazon Linux 2023
     2. t3.micro
-    3. keypair: timesmanager-ec2-dev
+    3. keypair: timesmanager-ec2-<環境>
         - RSA
         - pem
     4. Security Group設定
@@ -15,6 +15,8 @@
 
 2. ミドルウェアインストール
     1. Java / JDK
+        - Amazon Coretto 21
+        - 'dnf list --available "java-*corretto*"'
     2. Nginx
     3. Git
     4. unzip など必要ツール
